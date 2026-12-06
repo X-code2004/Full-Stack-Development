@@ -1,0 +1,342 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F7FB;
+    color: #14213D;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #2563EB;
+}
+
+section {
+    margin-bottom: 45px;
+}
+
+h2 {
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #64748B;
+    margin-bottom: 20px;
+}
+
+
+/* HEADER - FLEXBOX */
+
+header {
+    background-color: #14213D;
+    color: white;
+    padding: 20px 7%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #60A5FA;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #60A5FA;
+}
+
+
+
+main {
+    display: grid;
+    grid-template-columns: 3fr 1fr;
+    gap: 30px;
+
+    padding: 40px 7%;
+}
+
+.main-content {
+    min-width: 0;
+}
+
+
+
+.hero {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    margin-bottom: 45px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #64748B;
+    margin-bottom: 25px;
+}
+
+.hero figure {
+    width: 45%;
+}
+
+.hero img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+figcaption {
+    font-size: 13px;
+    color: #64748B;
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #2563EB;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+}
+
+.btn:hover {
+    background-color: #14213D;
+}
+
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.course-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 20px;
+    transition: 0.3s;
+}
+
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.course-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+.course-card h3,
+.course-card p,
+.course-card a {
+    margin-left: 15px;
+    margin-right: 15px;
+}
+
+.course-card h3 {
+    margin-top: 15px;
+}
+
+.course-card p {
+    color: #64748B;
+    margin-bottom: 15px;
+}
+
+
+/* STUDY RESOURCES */
+
+.resource-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.resource-list article {
+    background-color: white;
+    padding: 20px;
+    border-left: 4px solid #2563EB;
+    border-radius: 8px;
+}
+
+.resource-list p {
+    color: #64748B;
+}
+
+
+/* MULTIMEDIA */
+
+.media-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.media-box article {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+video {
+    width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+audio {
+    width: 100%;
+    margin-top: 20px;
+}
+
+
+/* SIDEBAR */
+
+aside {
+    background-color: #E8EEFA;
+    padding: 20px;
+    border-radius: 12px;
+    height: fit-content;
+}
+
+.sidebar-card {
+    background-color: white;
+    padding: 18px;
+    margin-top: 20px;
+    border-radius: 10px;
+}
+
+.sidebar-card ul {
+    padding-left: 20px;
+}
+
+.sidebar-card a:hover {
+    text-decoration: underline;
+}
+
+
+/* ABOUT SECTION */
+
+.about {
+    background-color: white;
+    padding: 40px 7%;
+}
+
+.about p {
+    max-width: 800px;
+    color: #64748B;
+}
+
+
+/* FOOTER - FLEXBOX */
+
+footer {
+    background-color: #14213D;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    main {
+        padding: 20px 5%;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .hero figure {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .media-box {
+        grid-template-columns: 1fr;
+    }
+
+    .about {
+        padding: 30px 5%;
+    }
+
+}
